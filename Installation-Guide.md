@@ -11,7 +11,7 @@ For this, first of all you need to download the package from releases page.
 
 ![image](https://user-images.githubusercontent.com/70327745/155835270-d9d1d2f4-0ba1-4459-80d2-1af8f2e8fb71.png)
 
-Then, download the .unitypackage file attached there.
+So, download the .unitypackage file attached there.
 
 ![image](https://user-images.githubusercontent.com/70327745/155835451-3276a3e7-93ab-4cbf-906e-c51b7d0f2db1.png)
 
