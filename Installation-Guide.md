@@ -30,7 +30,7 @@ Paste this URL in the input & click "Add":
 Done! Just remember each time you enter Unity, click on "Update" to check for updates & stay up to date
 
 ## Installing DotPlay from OpenUPM
-DotPlay's also available to install from [OpenUPM Package Registry](https://openupm.com/). To install DotPlay from OpenUPM, you have to install OpenUPM Cli that can be installed from [this link](https://github.com/openupm/openupm-cli).
+DotPlay's also available to install from [OpenUPM Package Registry](https://openupm.com/packages/com.matinmn87.dotplay). To install DotPlay from OpenUPM, you have to install OpenUPM Cli that can be installed from [this link](https://github.com/openupm/openupm-cli).
 After installation, open your command line & chose your project's directory:
 
 `cd "Your Project Directory"`
