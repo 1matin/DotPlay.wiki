@@ -25,7 +25,7 @@ To do this, open Package Manager In your Unity, click on + button & chose "Add p
 ![image](https://user-images.githubusercontent.com/70327745/155835809-842598f0-a414-4844-9eb5-89f78ded5ea0.png)
 
 Paste this URL in the input & click "Add":
-`https://github.com/matinmn87/Unity-DotPlay.git`
+`https://github.com/matinmn87/DotPlay.git`
 
 Done! Just remember each time you enter Unity, click on "Update" to check for updates & stay up to date
 
